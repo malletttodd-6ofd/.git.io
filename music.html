@@ -14,7 +14,7 @@
     text-align: center;
   }
   main {
-    max-width: 760px;
+    max-width: 1080px;
     margin: 0 auto;
     padding: 48px 20px 64px;
   }
@@ -74,6 +74,35 @@
     border-radius: 8px;
     display: block;
   }
+  .battle-grid {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .battle-video {
+    flex: 1 1 520px;
+    min-width: 0;
+  }
+  .battle-video .player {
+    margin: 0;
+  }
+  .poem {
+    flex: 1 1 380px;
+    min-width: 0;
+    font-size: 16px;
+    line-height: 1.65;
+    text-align: left;
+  }
+  .poem p {
+    margin: 0;
+  }
+  @media (max-width: 800px) {
+    .battle-grid { flex-direction: column; }
+    .battle-video { flex: 1 1 auto; width: 100%; }
+    .battle-video .player { margin: 0 auto; }
+    .poem { flex: 1 1 auto; }
+  }
   .coming-soon {
     border: 2px dashed #b9ad9b;
     border-radius: 8px;
@@ -103,11 +132,56 @@
 
   <section>
     <h2>The Battle</h2>
-    <p class="song-note">A personal poem,in song.</p>
-    <div class="player">
-      <iframe src="https://www.youtube.com/embed/sGVl_Agd1KE" title="The Battle" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <p class="song-note">A very personal poem, in song. Here it is, in its original words.</p>
+    <div class="battle-grid">
+      <div class="battle-video">
+        <div class="player">
+          <iframe src="https://www.youtube.com/embed/sGVl_Agd1KE" title="The Battle" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <!-- To change the thumbnail from the logo to a scene, change the thumbnail on YouTube itself — the player shows the video's own YouTube thumbnail, not an image on this page. -->
+      </div>
+      <div class="poem">
+        <p>I've taken some hits, I'm not at my best.<br>
+        Oh how I wish that my demons would rest.</p>
+        <p>Whispers of 'a major battle to come'.<br>
+        Well I'll make sure that this battle is won.<br>
+        They think I'm weak so they're poised to attack.<br>
+        But I'm ready to fight. No turning back.<br>
+        They think I'm broken, exhausted, weary.<br>
+        "Too much", not in my vocabulary.</p>
+        <p>So here we go! Bring it on! I'm ready!<br>
+        My focus is fixed, my hands are steady.<br>
+        I'll bleed all night till this battle is won.<br>
+        Then I'll fight you through the blaze of the sun.</p>
+        <p>So come...come on...come...let's battle.</p>
+        <p>Little do they know they've already lost.<br>
+        A line has been drawn, I won't let them cross.<br>
+        This is my life and now I choose to fight.<br>
+        Moving from darkness and into the light.<br>
+        They should have stopped seen the signs and rested.<br>
+        All they've done is make me battle tested.<br>
+        With a shield in hand and a valiant sword.<br>
+        I charge right into the large demon hoard.</p>
+        <p>So here we go! Bring it on! I'm ready!<br>
+        My focus is fixed, my hands are steady.<br>
+        I'll bleed all night till this battle is won.<br>
+        Then I'll fight you through the blaze of the sun.</p>
+        <p>So come...come on...come...let's battle.</p>
+        <p>Cutting! Gashing! I strike with a fury!<br>
+        No longer victim, I'm judge and jury.<br>
+        As the last head rolls I scream victory.<br>
+        I'll stand triumphant. Own my history.<br>
+        Dictate my future the way that I dream.<br>
+        With confidence, pride, how things should have been.<br>
+        Whatever life throws at me, I know this.<br>
+        I need space between me and the abyss.<br>
+        I choose to stand tall, hold my head up high.<br>
+        See the beauty in the land and the sky.</p>
+        <p>People who love me, I'll stand tall with them.<br>
+        I don't want to go through this shit again.</p>
+        <p>So come...come on...come...let's battle.</p>
+      </div>
     </div>
-    <!-- To change the thumbnail from the logo to a scene, change the thumbnail on YouTube itself — the player shows the video's own YouTube thumbnail, not an image on this page. -->
   </section>
 
   <section>
