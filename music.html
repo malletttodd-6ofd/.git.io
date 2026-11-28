@@ -85,7 +85,10 @@
     min-width: 0;
   }
   .battle-video .player {
-    margin: 0;
+    margin: 0 0 16px;
+  }
+  .battle-video .player:last-child {
+    margin-bottom: 0;
   }
   .poem {
     flex: 1 1 380px;
@@ -137,6 +140,9 @@
       <div class="battle-video">
         <div class="player">
           <iframe src="https://www.youtube.com/embed/sGVl_Agd1KE" title="The Battle" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="player">
+          <iframe src="https://www.youtube.com/embed/913nNkKcIq4" title="The Battle" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
         <!-- To change the thumbnail from the logo to a scene, change the thumbnail on YouTube itself — the player shows the video's own YouTube thumbnail, not an image on this page. -->
       </div>
