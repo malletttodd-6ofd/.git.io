@@ -172,7 +172,7 @@
     <h2>What you get</h2>
     <p>A really nice, premium hoodie. Not a cheap one.</p>
     <ul>
-      <li>My logo, embroidered on it — just enough embroidery to jazz it up.</li>
+      <li>My logo, embroidered on it — just enough embroidery to jazz it up. Black hoodie gets white lettering, white hoodie gets black lettering, same red diamond.</li>
       <li>Your own one-of-one limerick, screen-printed on it. Nobody else in the world gets that limerick.</li>
       <li>A scannable QR code on the hoodie, so anyone who likes it can scan it and get their own.</li>
     </ul>
@@ -218,7 +218,7 @@
       <label for="email">Your email <span>— so I can send your limerick back to you</span></label>
       <input id="email" name="_replyto" type="email" required>
 
-      <label for="size">Hoodie size <span>— S to 2XL, black only (locked 2026-11-29)</span></label>
+      <label for="size">Hoodie size <span>— S to 2XL, black or white (locked 2026-11-29)</span></label>
       <select id="size" name="hoodie_size" required>
         <option value="" disabled selected>Choose a size</option>
         <option>Small</option>
@@ -228,8 +228,12 @@
         <option>2XL</option>
       </select>
 
-      <label for="colour">Hoodie colour <span>— black only</span></label>
-      <input id="colour" name="hoodie_colour" type="text" value="Black" readonly>
+      <label for="colour">Hoodie colour <span>— black or white</span></label>
+      <select id="colour" name="hoodie_colour" required>
+        <option value="" disabled selected>Choose a colour</option>
+        <option>Black</option>
+        <option>White</option>
+      </select>
 
       <label for="character">Character’s name</label>
       <input id="character" name="character_name" type="text" required>
