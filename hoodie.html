@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Own Limerick Hoodie | Todd Sean Mallett</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #2a1540;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 20px 64px;
+  }
+  h1 {
+    font-size: 42px;
+    letter-spacing: 0.08em;
+    margin: 0 0 12px;
+    text-transform: uppercase;
+  }
+  .intro {
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 auto 40px;
+    max-width: 560px;
+    color: #dddddd;
+  }
+  .divider {
+    width: 120px;
+    height: 2px;
+    background: #7a1f2b;
+    margin: 0 auto 40px;
+    border: none;
+  }
+  section {
+    background: #ffffff;
+    color: #333333;
+    border-radius: 12px;
+    padding: 32px 24px;
+    margin: 0 0 32px;
+    box-shadow: 0 2px 12px rgba(51, 51, 51, 0.08);
+    text-align: left;
+  }
+  h2 {
+    font-size: 24px;
+    letter-spacing: 0.06em;
+    margin: 0 0 8px;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  p, li {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .price-box {
+    background: #2a1540;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+    margin: 20px 0 0;
+  }
+  .price-box strong {
+    font-size: 22px;
+  }
+  .steps {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+    counter-reset: step;
+  }
+  .steps li {
+    counter-increment: step;
+    margin: 0 0 16px;
+    padding-left: 44px;
+    position: relative;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #7a1f2b;
+    color: #ffffff;
+    text-align: center;
+    line-height: 30px;
+    font-size: 16px;
+  }
+  .note {
+    font-style: italic;
+    text-align: center;
+    color: #555555;
+  }
+  form {
+    margin-top: 16px;
+  }
+  label {
+    display: block;
+    font-size: 16px;
+    margin: 16px 0 6px;
+    font-weight: bold;
+  }
+  label span {
+    font-weight: normal;
+    font-style: italic;
+    color: #666666;
+  }
+  input, select, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    padding: 10px 12px;
+    border: 1px solid #999999;
+    border-radius: 8px;
+  }
+  textarea {
+    min-height: 90px;
+  }
+  button {
+    display: block;
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    background: #7a1f2b;
+    color: #ffffff;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .pay-placeholder {
+    background: #f5f1e9;
+    border: 2px dashed #b9ad9b;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    font-style: italic;
+    color: #666666;
+  }
+  .back-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #dddddd;
+    font-size: 17px;
+  }
+  @media (max-width: 600px) {
+    h1 { font-size: 32px; }
+    section { padding: 24px 16px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Your Own Limerick Hoodie</h1>
+  <p class="intro">One premium hoodie, made just for you — with a limerick written about a character you love.</p>
+  <hr class="divider">
+
+  <section>
+    <h2>What you get</h2>
+    <p>A really nice, premium hoodie. Not a cheap one.</p>
+    <ul>
+      <li>My logo, embroidered on it — just enough embroidery to jazz it up.</li>
+      <li>Your own one-of-one limerick, screen-printed on it. Nobody else in the world gets that limerick.</li>
+      <li>A scannable QR code on the hoodie, so anyone who likes it can scan it and get their own.</li>
+    </ul>
+    <p>That is the whole thing. One hoodie, one limerick, made for one person.</p>
+    <div class="price-box">
+      <!-- TODD'S PRICE, Step A LOCKED 2026-11-29. $124.95, shipping included.
+           $124.95 − ~$70.50 Printful delivered cost − ~$3.92 Stripe ≈ $50 kept.
+           That $50 covers hoodie markup + a nominal fee for the custom limerick.
+           Todd touches no shipping; Printful ships it. -->
+      <strong>Price: $124.95, shipping included</strong><br>
+      <span style="font-size:16px;">No charge until you have seen and approved your limerick.</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Tell me about your character.</strong> Fill in the little form below — your name, how to reach you, your hoodie size, and some fun, goofy, trustworthy facts about a character.</li>
+      <li><strong>I write your limerick.</strong> I write a one-of-one limerick about that character, just for you, and I send it back to you.</li>
+      <li><strong>You say “yeah, that’s good.”</strong> Only then do you pay. If you don’t like the limerick, you don’t pay, and no hoodie is made.</li>
+      <li><strong>Your hoodie is made, just for you.</strong> With your limerick screen-printed on it, and sent to you.</li>
+    </ol>
+    <p class="note">That’s the easy button. No shop full of hats and mugs. Just this one thing.</p>
+  </section>
+
+  <section>
+    <h2>Yeah, I want that</h2>
+    <p>Fill this in, and I’ll get your note. This form costs you nothing to send.</p>
+
+    <!--
+      FORM SETUP DONE 2026-11-29 (Step D): Free Formspree account for
+      malletttodd@gmail.com, form "Limerick Hoodie", ID xdegvvoj, verified.
+      Free plan: $0, 50 submissions a month, no card. Emails go to
+      malletttodd@gmail.com with subject "New limerick hoodie request"
+      — filter on that subject in Gmail to keep orders out of the junk.
+    -->
+    <form action="https://formspree.io/f/xdegvvoj" method="POST">
+      <input type="hidden" name="_subject" value="New limerick hoodie request">
+
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Your email <span>— so I can send your limerick back to you</span></label>
+      <input id="email" name="_replyto" type="email" required>
+
+      <label for="size">Hoodie size <span>— S to 2XL, black only (locked 2026-11-29)</span></label>
+      <select id="size" name="hoodie_size" required>
+        <option value="" disabled selected>Choose a size</option>
+        <option>Small</option>
+        <option>Medium</option>
+        <option>Large</option>
+        <option>XL</option>
+        <option>2XL</option>
+      </select>
+
+      <label for="colour">Hoodie colour <span>— black only</span></label>
+      <input id="colour" name="hoodie_colour" type="text" value="Black" readonly>
+
+      <label for="character">Character’s name</label>
+      <input id="character" name="character_name" type="text" required>
+
+      <label for="fact1">Fun fact 1 about the character</label>
+      <input id="fact1" name="fun_fact_1" type="text" required>
+
+      <label for="fact2">Fun fact 2 about the character</label>
+      <input id="fact2" name="fun_fact_2" type="text">
+
+      <label for="fact3">Fun fact 3 about the character</label>
+      <input id="fact3" name="fun_fact_3" type="text">
+
+      <label for="fact4">Fun fact 4 about the character <span>— optional, more is better</span></label>
+      <input id="fact4" name="fun_fact_4" type="text">
+
+      <label for="anything-else">Anything else you want in the limerick?</label>
+      <textarea id="anything-else" name="anything_else"></textarea>
+
+      <button type="submit">Send my character — I want my hoodie</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Paying — only after you approve your limerick</h2>
+    <p>You do <strong>not</strong> pay on this page. Todd will send you a payment link by email, after you have seen your limerick and said “yeah, that’s good.”</p>
+    <!--
+      TODO — PAYMENT LINK (do this once, before the page goes live):
+      Recommended: Stripe Payment Links.
+        - Make a free Stripe account (Canada), make ONE Payment Link for this
+          hoodie at the final price Todd sets, and paste its URL here AND
+          send that same link to each buyer by email after they approve
+          their limerick.
+        - Replace PASTE_YOUR_STRIPE_PAYMENT_LINK_HERE below with that URL.
+        - Stripe standard Canada pricing (checked Nov 2026): 2.9% + CA$0.30
+          per successful domestic card payment, +0.8% for international cards.
+          No setup fee, no monthly fee, no extra fee to make a Payment Link.
+        - Do NOT put a live pay button on this page. Payment only happens
+          after the buyer approves the limerick, by the link Todd sends them.
+    -->
+    <div class="pay-placeholder">
+      Payment link — to be added by Todd.<br>
+      <!-- PASTE_YOUR_STRIPE_PAYMENT_LINK_HERE -->
+      (Stripe Payment Link, one link for this hoodie, at the price Todd sets.)
+    </div>
+  </section>
+
+  <section>
+    <h2>What this costs, plainly</h2>
+    <p>No monthly fee. No subscription. No one charges you when nothing is sold.</p>
+    <ul>
+      <li><strong>This page and form:</strong> free. Formspree free plan — $0, 50 requests a month.</li>
+      <li><strong>Payment:</strong> Stripe takes 2.9% + CA$0.30 from a sale, only when a sale happens. No monthly fee.</li>
+      <li><strong>Making the hoodie:</strong> Printful makes one hoodie at a time, only after it is paid for. Todd pays Printful for that one hoodie, out of the money the buyer just paid. No monthly fee, no stock to buy up front.</li>
+    </ul>
+    <p>No Shopify. No Printify Premium. If a third party is ever involved, it will be named here, with what it charges.</p>
+  </section>
+
+  <a class="back-link" href="index.html">&larr; Back to ToddSeanMallett.com</a>
+</main>
+</body>
+</html>
