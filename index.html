@@ -407,6 +407,41 @@
       margin-bottom:24px;
     }
 
+    .ds-panels{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:16px;
+      margin:8px 0 24px;
+    }
+    .ds-panels figure{
+      background:#fff;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 16px 36px rgba(0,0,0,.45);
+    }
+    .ds-panels img{
+      width:100%;
+      display:block;
+    }
+    .ds-panels figcaption{
+      padding:12px 14px;
+      color:#222;
+      font-size:.92rem;
+      line-height:1.45;
+      text-align:center;
+    }
+    .ds-story{
+      text-align:left;
+      max-width:720px;
+      margin:0 auto 24px;
+    }
+    .ds-story p{
+      margin-bottom:14px;
+    }
+    @media (max-width:760px){
+      .ds-panels{grid-template-columns:1fr;}
+    }
+
     .book .button{
       margin-top:auto;
       align-self:center;
@@ -771,6 +806,28 @@
   <div class="badge">Children's Book</div>
   <h3>Disappointment Sandwiches</h3>
   <p>A delightfully disappointing journey into the world of Billy and Mom, filled with humour, surprises and a reminder that things don't always go as planned.</p>
+  <div class="ds-panels">
+    <figure>
+      <img src="ds-stale-bread.jpg" alt="Mom holding a loaf of bread stamped Best Before 05/01/1929">
+      <figcaption>Would it be stale bread?</figcaption>
+    </figure>
+    <figure>
+      <img src="ds-cold-butter.jpg" alt="Mom trying to cut cold butter with a hammer and chisel">
+      <figcaption>Would it rip from cold butter?</figcaption>
+    </figure>
+    <figure>
+      <img src="ds-deli-meat.jpg" alt="Billy and Mom in the kitchen arguing about mustard and baloney">
+      <figcaption>Would it have some strange deli meat? He felt a cold shudder.</figcaption>
+    </figure>
+  </div>
+  <div class="ds-story">
+    <p>This one started about a year and a half ago, when I got out of the hospital. I had spent six weeks in there, and I had met a poet — a traditional, flowery prose poet, not a rhymer. I loved his book. Me, I had only ever been a limerick guy, since grade four — I could snap a limerick about anybody, anytime.</p>
+    <p>Out of hospital, trying to find myself, I wrote The Battle, then I thought, okay, functionally try to do something. Come up with a concept, get it on paper as a poem, then try to illustrate it and make it a book.</p>
+    <p>I made rough scratch notes — I still have them — then I bought a book, drew the squares in, and really tried. A panel of Billy, a panel of Mom. Those were not the worst in the world. The next attempt? Yeah, they were the worst in the world. I cannot draw at all. I cannot make any two things look the same, panel to panel.</p>
+    <p>Then I tried AI image generation, when I first realised it was a thing. It was horrible at first. I settled for the first release, put it out, and it was not good enough. I redid it with the pro version, much improved, put it back out, and still, nothing. I pulled it down again. I was done doing it a third time.</p>
+    <p>It was my first attempt at something, and I learned so much along the way — especially learning KDP, and a cover, from scratch. It is hard even now, and I am experienced.</p>
+    <p>It is about a kid with a great imagination, so I could make him do whatever I wanted, put in the gags — and his Mom, very exaggerated, because that is my humour.</p>
+  </div>
   <a class="button" href="https://www.amazon.ca/dp/B0H5VQPDFZ" target="_blank" rel="noopener">Available on Amazon</a>
 </article>
 
