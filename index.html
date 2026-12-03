@@ -194,6 +194,19 @@
       height:100%;
       object-fit:cover;
       display:block;
+      opacity:0;
+      transform:scale(1.35);
+      animation: logo-slam .45s cubic-bezier(.2,1.6,.4,1) 2.7s 1 forwards;
+    }
+
+    @keyframes logo-slam {
+      0% { opacity:0; transform:scale(1.35); }
+      60% { opacity:1; transform:scale(.96); }
+      100% { opacity:1; transform:scale(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-mark img { animation:none; opacity:1; transform:none; }
     }
 
     .eyebrow{
@@ -712,31 +725,44 @@
        style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;">
 
     <style>
+      .diamond-base {
+        fill: #ff3045;
+        opacity: 1;
+        animation: diamond-hide .3s ease 2.7s 1 forwards;
+      }
+
+      @keyframes diamond-hide {
+        to { opacity: 0; }
+      }
+
       .red-trace {
-        stroke-dasharray: 4 96;
-        stroke-dashoffset: 0;
+        stroke-dasharray: 100;
+        stroke-dashoffset: 100;
         opacity: 0;
         filter: drop-shadow(0 0 7px #ff3045);
-        animation: diamond-trace 2.8s linear 0.4s 1 forwards;
+        animation: diamond-trace 2.2s ease-in-out 0.4s 1 forwards;
       }
 
       @keyframes diamond-trace {
-        0% { opacity: 0; stroke-dashoffset: 0; }
-        8% { opacity: 1; }
-        88% { opacity: 1; }
-        100% { opacity: 0; stroke-dashoffset: -100; }
+        0% { opacity: 1; stroke-dashoffset: 100; }
+        85% { opacity: 1; stroke-dashoffset: 0; }
+        100% { opacity: 0; stroke-dashoffset: 0; }
       }
 
       @media (prefers-reduced-motion: reduce) {
-        .red-trace { animation: none; opacity: 0; }
+        .red-trace, .diamond-base { animation: none; opacity: 0; }
       }
     </style>
+
+    <path class="diamond-base"
+          d="M500 100 L730 500 L500 850 L232 500 Z"
+          fill="#ff3045"/>
 
     <path class="red-trace"
           d="M500 100 L730 500 L500 850 L232 500 Z"
           pathLength="100"
           fill="none"
-          stroke="#ff3045"
+          stroke="#ffffff"
           stroke-width="12"
           stroke-linecap="round"/>
   </svg>
