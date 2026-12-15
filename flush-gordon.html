@@ -63,7 +63,35 @@ footer{text-align:center;padding:25px 15px;background:var(--ink);color:#fff;line
     <figure class="page"><img src="FGunzipped/26%20redo2.jfif" alt="Flush Gordon, panel 26 of 28" loading="lazy"><figcaption>26 / 28</figcaption></figure>
     <figure class="page"><img src="FGunzipped/flush-gordon-27.jpg" alt="Flush Gordon, panel 27 of 28" loading="lazy"><figcaption>27 / 28</figcaption></figure>
     <figure class="page"><img src="FGunzipped/flush-gordon-28.jpg" alt="Flush Gordon, post-credit scene, panel 28 of 28" loading="lazy"><figcaption>28 / 28 — post-credit scene</figcaption></figure>
-<section class="endcard"><h2>Flush will return.</h2><p>More volumes are percolating. In the meantime, there are books with a soundtrack, more comics, and other unreasonable things to explore.</p><a class="button" href="index.html#books">See the books</a><a class="button" href="comics.html">More comics</a></section>
+<section class="endcard"><h2>Flush will return.</h2><p>More volumes are percolating. In the meantime, there are books with a soundtrack, more comics, and other unreasonable things to explore.</p><a class="button" href="index.html#books">See the books</a><a class="button" href="comics.html">More comics</a>
+<p style="margin-top:20px;"><button id="share-flush" type="button" style="background:#ffd400;color:#111;font-weight:bold;font-size:1.05rem;padding:14px 28px;border:none;border-radius:999px;cursor:pointer;">Share Flush Gordon</button></p>
+<p id="share-note" aria-live="polite" style="min-height:1.4em;"></p>
+</section>
+<script>
+document.getElementById('share-flush').addEventListener('click', async function () {
+  var url = 'https://toddseanmallett.com/flush-gordon.html';
+  var note = document.getElementById('share-note');
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: 'Flush Gordon — The Full Feature, Free',
+        text: 'Flush Gordon: a piece of poo brokers peace across the universe — or somebody gets flushed. Read the whole comic free.',
+        url: url
+      });
+    } catch (e) { /* reader closed the share sheet */ }
+  } else if (navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      await navigator.clipboard.writeText(url);
+      note.textContent = 'Link copied!';
+      setTimeout(function () { note.textContent = ''; }, 3000);
+    } catch (e) {
+      note.textContent = url;
+    }
+  } else {
+    note.textContent = url;
+  }
+});
+</script>
 </main>
 <footer>Todd Sean Mallett · <a href="index.html">toddseanmallett.com</a></footer>
 </body>
